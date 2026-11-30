@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1301-number-of-paths-with-max-score) |
+| [1357-apply-discount-every-n-orders](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1406-stone-game-iii) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0904-fruit-into-baskets) |
 | [1096-brace-expansion-ii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -769,6 +771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0933-number-of-recent-calls) |
+| [1357-apply-discount-every-n-orders](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1357-apply-discount-every-n-orders) |
 ## Tree
 |  |
 | ------- |
