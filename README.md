@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0486-predict-the-winner) |
+| [0622-design-circular-queue](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0682-baseball-game) |
@@ -760,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0239-sliding-window-maximum) |
+| [0622-design-circular-queue](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0622-design-circular-queue) |
 | [0649-dota2-senate](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0933-number-of-recent-calls) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vickyshinde30805/leetcode-programs/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -793,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0206-reverse-linked-list) |
+| [0622-design-circular-queue](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Floyd's Cycle Finding Algorithm
@@ -819,6 +822,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0933-number-of-recent-calls) |
 | [1357-apply-discount-every-n-orders](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1357-apply-discount-every-n-orders) |
 ## Tree
