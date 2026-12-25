@@ -13,7 +13,7 @@ class Solution:
         res=[]
         queue=deque([root])
 
-        while queue:
+        while len(queue)>0:
             level=[]
             for i in range(len(queue)):
                 e=queue.popleft()
