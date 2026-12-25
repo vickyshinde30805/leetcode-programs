@@ -12,4 +12,4 @@ class Solution:
             return 4
         if presses==2:
             return 7
-        return 8    
+        return 8
