@@ -490,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0672-bulb-switcher-ii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -631,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0143-reorder-list) |
+| [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0232-implement-queue-using-stacks) |
 | [0678-valid-parenthesis-string](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0678-valid-parenthesis-string) |
@@ -840,6 +842,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vickyshinde30805/leetcode-programs/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -847,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
