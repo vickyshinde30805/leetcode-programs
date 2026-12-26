@@ -7,8 +7,8 @@
 class Solution:
     
     def diameterOfBinaryTree(self, root: Optional[TreeNode]) -> int:
-        
         ans=0
+
         def solve(root):
             if not root:
                 return 0
@@ -20,3 +20,6 @@ class Solution:
             return 1+max(left,right)
         solve(root)
         return ans
+
+        
+        
