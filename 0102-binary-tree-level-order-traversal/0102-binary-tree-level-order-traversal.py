@@ -9,22 +9,19 @@ class Solution:
     def levelOrder(self, root: TreeNode | None) -> list[list[int]]:
         if root==None:
             return []
-        
         queue=deque([root])
         res=[]
-        while len(queue)>0:
+        
+        while queue:
             level=[]
             for i in range(len(queue)):
                 e=queue.popleft()
                 level.append(e.val)
-                if e.left is not None:
+                if e.left!=None:
                     queue.append(e.left)
                 if e.right != None:
                     queue.append(e.right)
-            
             res.append(level)
         return res
-        
-                
 
         
