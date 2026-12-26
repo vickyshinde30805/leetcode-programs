@@ -504,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0110-balanced-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -863,6 +864,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0110-balanced-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vickyshinde30805/leetcode-programs/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -877,6 +879,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0110-balanced-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
@@ -938,4 +941,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0319-bulb-switcher) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
