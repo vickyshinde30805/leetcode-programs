@@ -507,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1202-smallest-string-with-swaps) |
@@ -870,6 +871,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -886,6 +888,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyshinde30805/leetcode-programs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -952,4 +955,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0543-diameter-of-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vickyshinde30805/leetcode-programs/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
